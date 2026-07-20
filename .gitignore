@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+backend/data/cameras.db
+backend/go2rtc.log
+backend/bin/go2rtc
+.DS_Store
+.gemini/
+diary/

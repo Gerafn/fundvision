@@ -1,0 +1,115 @@
+streams:
+  cam_3:
+    - rtsp://admin:pro106233@10.20.4.213:7554/Streaming/Channels/302
+  cam_4:
+    - rtsp://admin:pro106233@10.20.4.213:7554/Streaming/Channels/402
+  cam_5:
+    - rtsp://admin:pro106233@10.20.4.213:7554/Streaming/Channels/502
+  cam_6:
+    - rtsp://admin:pro106233@10.20.4.213:7554/Streaming/Channels/602
+  cam_7:
+    - rtsp://admin:pro106233@10.20.4.213:7554/Streaming/Channels/702
+  cam_8:
+    - rtsp://admin:pro106233@10.20.4.213:7554/Streaming/Channels/802
+  cam_9:
+    - rtsp://admin:pro106233@10.20.4.213:7554/Streaming/Channels/902
+  cam_10:
+    - rtsp://admin:pro106233@10.20.4.213:7554/Streaming/Channels/1002
+  cam_11:
+    - rtsp://admin:pro106233@10.20.4.213:7554/Streaming/Channels/1102
+  cam_13:
+    - rtsp://admin:pro106233@10.20.4.213:7554/Streaming/Channels/1302
+  cam_15:
+    - rtsp://admin:pro106233@10.20.4.213:7554/Streaming/Channels/1502
+  cam_20:
+    - rtsp://admin:pro106233@10.20.4.213:7554/Streaming/Channels/2002
+  cam_21:
+    - rtsp://admin:pro106233@10.20.4.213:7554/Streaming/Channels/2102
+  cam_22:
+    - rtsp://admin:pro106233@10.20.4.213:7554/Streaming/Channels/2202
+  cam_23:
+    - rtsp://admin:pro106233@10.20.4.213:7554/Streaming/Channels/2302
+  cam_24:
+    - rtsp://admin:pro106233@10.20.4.213:7554/Streaming/Channels/2402
+  cam_25:
+    - rtsp://admin:pro106233@10.20.4.213:7554/Streaming/Channels/2502
+  cam_26:
+    - rtsp://admin:pro106233@10.20.4.213:7554/Streaming/Channels/2602
+  cam_27:
+    - rtsp://admin:pro106233@10.20.4.213:7554/Streaming/Channels/2702
+  cam_28:
+    - rtsp://admin:pro106233@10.20.4.213:7554/Streaming/Channels/2802
+  cam_29:
+    - rtsp://admin:pro106233@10.20.4.213:7554/Streaming/Channels/2902
+  cam_30:
+    - rtsp://admin:pro106233%40@10.10.4.205:554/Streaming/Channels/102
+  cam_31:
+    - rtsp://admin:pro106233%40@10.10.4.205:554/Streaming/Channels/202
+  cam_32:
+    - rtsp://admin:pro106233%40@10.10.4.205:554/Streaming/Channels/302
+  cam_34:
+    - rtsp://admin:pro106233%40@10.10.4.205:554/Streaming/Channels/502
+  cam_35:
+    - rtsp://admin:pro106233%40@10.10.4.205:554/Streaming/Channels/602
+  cam_36:
+    - rtsp://admin:pro106233%40@10.10.4.205:554/Streaming/Channels/702
+  cam_37:
+    - rtsp://admin:pro106233%40@10.10.4.205:554/Streaming/Channels/802
+  cam_38:
+    - rtsp://admin:pro106233%40@10.10.4.205:554/Streaming/Channels/902
+  cam_39:
+    - rtsp://admin:pro106233%40@10.10.4.205:554/Streaming/Channels/1002
+  cam_40:
+    - rtsp://admin:pro106233%40@10.10.4.205:554/Streaming/Channels/1102
+  cam_41:
+    - rtsp://admin:pro106233%40@10.10.4.205:554/Streaming/Channels/1202
+  cam_42:
+    - rtsp://admin:pro106233%40@10.10.4.205:554/Streaming/Channels/1302
+  cam_43:
+    - rtsp://admin:pro106233%40@10.10.4.205:554/Streaming/Channels/1402
+  cam_45:
+    - rtsp://admin:pro106233%40@10.10.4.205:554/Streaming/Channels/1602
+  cam_46:
+    - rtsp://admin:pro106233%40@10.10.4.205:554/Streaming/Channels/1702
+  cam_48:
+    - rtsp://admin:pro106233%40@10.10.4.205:554/Streaming/Channels/1902
+  cam_49:
+    - rtsp://admin:pro106233%40@10.10.4.205:554/Streaming/Channels/2002
+  cam_50:
+    - rtsp://admin:pro106233%40@10.10.4.205:554/Streaming/Channels/2102
+  cam_51:
+    - rtsp://admin:pro106233%40@10.10.4.205:554/Streaming/Channels/2202
+  cam_52:
+    - rtsp://admin:pro106233%40@10.10.4.205:554/Streaming/Channels/2302
+  cam_53:
+    - rtsp://admin:pro106233%40@10.10.4.205:554/Streaming/Channels/2402
+  cam_54:
+    - rtsp://admin:pro106233%40@10.10.4.205:554/Streaming/Channels/2502
+  cam_56:
+    - rtsp://admin:pro106233%40@10.10.4.205:554/Streaming/Channels/2702
+  cam_57:
+    - rtsp://admin:pro106233%40@10.10.4.205:554/Streaming/Channels/2802
+  cam_58:
+    - rtsp://admin:pro106233%40@10.10.4.205:554/Streaming/Channels/2902
+  cam_59:
+    - rtsp://admin:pro106233%40@10.10.4.205:554/Streaming/Channels/3002
+  cam_60:
+    - rtsp://admin:pro106233%40@10.10.4.205:554/Streaming/Channels/3102
+  cam_61:
+    - rtsp://admin:pro106233%40@10.10.4.205:554/Streaming/Channels/3202
+
+api:
+  listen: ":1984"
+  origin: "*"
+
+rtsp:
+  default_query: "mp4"
+  timeout: 10
+
+webrtc:
+  listen: ":8555"
+  candidates:
+    - 127.0.0.1
+    - 10.10.1.1
+    - 10.10.1.1
+    - stun:stun.l.google.com:19302

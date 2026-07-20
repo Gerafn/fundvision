@@ -1,0 +1,17 @@
+version: '3.8'
+
+services:
+  fundivision:
+    build: .
+    container_name: fundi-vision
+    restart: always
+    environment:
+      - SERVER_IP=10.10.0.226
+      - DOCKER_CONTAINER=true
+    ports:
+      - "8000:8000"       # FastAPI Dashboard Web UI & API
+      - "1984:1984"       # go2rtc Streaming API & Admin Panel
+      - "8555:8555/tcp"   # go2rtc WebRTC TCP Candidate Port
+      - "8555:8555/udp"   # go2rtc WebRTC UDP Candidate Port
+    volumes:
+      - ./backend/data:/app/backend/data
